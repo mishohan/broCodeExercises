@@ -1,0 +1,41 @@
+
+#myH1{
+    font-size: 5rem;
+}
+
+#myBtn{
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 15px;
+}
+
+.enabled{
+    background-color: royalblue;
+    color: white;
+}
+
+.hover{
+    box-shadow: 0 0 10px hsla(0, 0%, 0%, 0.5);
+    font-weight: bold;
+    cursor: pointer;
+}
+.disabled{
+    background-color: gray;
+    color: lightgray;
+}
+
+.container{
+    border: 1px solid black;
+    height: 50vh;
+    
+}
+
+.myBtns{
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 15px;
+}

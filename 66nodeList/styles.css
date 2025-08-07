@@ -1,0 +1,20 @@
+.myBtn{
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 20px;
+    color: white;
+    background-color: hsl(225, 73%, 50%);
+}
+
+/*
+.myBtn:hover{
+    cursor: pointer;
+    background-color: hsl(225, 73%, 45%);
+}
+
+.myBtn:active{
+    background-color: hsl(225, 73%, 35%);
+}
+    */
